@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open wikipedia",
+  "Type": "Screen",
+  "Id": "4prnHeGksECClv2RL6EcmA",
+  "Reference": "Cs96T9kxAUGbhP6A5D6o3Q/4prnHeGksECClv2RL6EcmA",
+  "ParentRef": "Cs96T9kxAUGbhP6A5D6o3Q/aHo-7k4VH0CkXTSxZquS4g",
+  "Created": "2026-04-26T19:57:53.1415184Z",
+  "Updated": "2026-04-26T19:57:53.1415184Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

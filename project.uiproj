@@ -1,0 +1,6 @@
+{
+  "Name": "LegalarioTest",
+  "ProjectType": "Process",
+  "Description": "Legario test",
+  "MainFile": "Main.xaml"
+}

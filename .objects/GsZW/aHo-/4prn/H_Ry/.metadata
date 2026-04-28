@@ -1,0 +1,14 @@
+﻿{
+  "Name": "UiPath fue fundada en 2…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "H_Ry8rnV0Uy6eFxy8AIxAQ",
+  "Reference": "Cs96T9kxAUGbhP6A5D6o3Q/H_Ry8rnV0Uy6eFxy8AIxAQ",
+  "ParentRef": "Cs96T9kxAUGbhP6A5D6o3Q/4prnHeGksECClv2RL6EcmA",
+  "Created": "2026-04-26T22:29:48.0898078Z",
+  "Updated": "2026-04-26T22:29:48.0898078Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

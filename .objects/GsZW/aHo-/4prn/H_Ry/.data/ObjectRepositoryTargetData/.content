@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3WHNIMTobUmZyiBGf_Fm3A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/UiPath" DesignTimeRectangle="807, 626, 948, 156" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='mwEw' tag='P' /&gt;" Guid="9931014d-9e15-4b96-94ff-b2b10605eab6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiPath - Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="39042fcb3e7933726b928b4d5a0c061a.jpg" xmlns="">0xoNA3-djSE-dTiflslwfNg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

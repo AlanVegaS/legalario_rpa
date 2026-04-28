@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mOLdfvNfeU6epDnK4Uz45g" Reference="Cs96T9kxAUGbhP6A5D6o3Q/vnX3prjDp02DSQRoxEKKlQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/Wikipedia:Portada" DesignTimeRectangle="1211, 202, 72, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="5f3d01de-bd05-4cf0-86e5-67de04ea2df0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e39c57caa51c4e6aa5b1586801950ecf.jpg" xmlns="">0-we0BgYgPEqDfj0ujEKcYw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
